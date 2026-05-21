@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>寵物分享交流平台</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🐾 寵物分享交流平台</h1>
+    </header>
+
+    <section class="login-box">
+
+        <h2>登入 / 註冊</h2>
+
+        <input type="text"
+            id="username"
+            placeholder="輸入帳號">
+
+        <input type="password"
+            id="password"
+            placeholder="輸入密碼">
+
+        <button onclick="login()">
+            登入
+        </button>
+
+        <h3>請選擇有貓咪的圖片</h3>
+
+        <div class="captcha-box">
+
+            <img src="images/cat.jpg"
+                onclick="checkCaptcha(true)">
+
+            <img src="images/dog.jpg"
+                onclick="checkCaptcha(false)">
+
+            <img src="images/bird.jpg"
+                onclick="checkCaptcha(false)">
+
+            <img src="images/food.jpg"
+                onclick="checkCaptcha(false)">
+        </div>
+
+    </section>
+
+    <section class="post-box">
+
+        <h2>新增貼文</h2>
+
+        <input type="text"
+            id="title"
+            placeholder="貼文主題">
+
+        <textarea id="content"
+            placeholder="輸入貼文內容"></textarea>
+
+        <button onclick="addPost()">
+            發布貼文
+        </button>
+
+    </section>
+
+    <section>
+
+        <h2>分享區</h2>
+
+        <div id="post-list"></div>
+
+    </section>
+
+    <section id="profile-page">
+
+        <h2>個人頁面</h2>
+
+        <p id="profile-name">
+            請點選貼文作者查看個人頁面
+        </p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
